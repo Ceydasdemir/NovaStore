@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 1499.9,
+    "stock": 45,
+    "image": "assets/images/p1.png",
+    "description": "Over-ear headphones with Bluetooth 5.3, noise isolation and up to 30 hours of battery life."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 2899.0,
+    "stock": 12,
+    "image": "assets/images/p2.png",
+    "description": "Tracks steps, heart rate and sleep. Water resistant, with a bright always-on display."
+  },
+  {
+    "id": 3,
+    "name": "Power Bank 20000 mAh",
+    "category": "Electronics",
+    "price": 749.5,
+    "stock": 60,
+    "image": "assets/images/p3.png",
+    "description": "Charges a phone about four times. Two USB ports and one USB-C port with fast charging."
+  },
+  {
+    "id": 4,
+    "name": "Basic T-Shirt",
+    "category": "Clothing",
+    "price": 249.9,
+    "stock": 120,
+    "image": "assets/images/p4.png",
+    "description": "Soft 100% cotton t-shirt with a relaxed fit. Easy to wear every day."
+  },
+  {
+    "id": 5,
+    "name": "Jeans",
+    "category": "Clothing",
+    "price": 899.0,
+    "stock": 18,
+    "image": "assets/images/p5.png",
+    "description": "Straight-cut jeans made from sturdy stretch denim."
+  },
+  {
+    "id": 6,
+    "name": "Winter Coat",
+    "category": "Clothing",
+    "price": 2199.0,
+    "stock": 9,
+    "image": "assets/images/p6.png",
+    "description": "Warm padded coat with a zip front and a water-repellent outer layer."
+  },
+  {
+    "id": 7,
+    "name": "Les Misérables",
+    "category": "Books",
+    "price": 189.5,
+    "stock": 80,
+    "image": "assets/images/p7.png",
+    "description": "Victor Hugo's classic novel about justice, mercy and the struggle of ordinary people."
+  },
+  {
+    "id": 8,
+    "name": "Crime and Punishment",
+    "category": "Books",
+    "price": 165.0,
+    "stock": 15,
+    "image": "assets/images/p8.png",
+    "description": "Dostoevsky's story of a young student and the weight of his guilt."
+  },
+  {
+    "id": 9,
+    "name": "Madonna in a Fur Coat",
+    "category": "Books",
+    "price": 110.0,
+    "stock": 200,
+    "image": "assets/images/p9.png",
+    "description": "Sabahattin Ali's quiet and moving love story set in Berlin and Ankara."
+  },
+  {
+    "id": 10,
+    "name": "Moisturizing Cream",
+    "category": "Cosmetics",
+    "price": 329.9,
+    "stock": 55,
+    "image": "assets/images/p10.png",
+    "description": "Light daily face cream that keeps skin soft for 24 hours. Fragrance free."
+  },
+  {
+    "id": 11,
+    "name": "Perfume 50 ml",
+    "category": "Cosmetics",
+    "price": 1299.0,
+    "stock": 7,
+    "image": "assets/images/p11.png",
+    "description": "Fresh floral perfume with notes of jasmine and light musk."
+  },
+  {
+    "id": 12,
+    "name": "Coffee Machine",
+    "category": "Home & Living",
+    "price": 3499.0,
+    "stock": 14,
+    "image": "assets/images/p12.png",
+    "description": "Filter coffee machine with a 1.2 litre glass pot and a keep-warm function."
+  },
+  {
+    "id": 13,
+    "name": "Duvet Cover Set",
+    "category": "Home & Living",
+    "price": 799.0,
+    "stock": 30,
+    "image": "assets/images/p13.png",
+    "description": "Double size duvet cover with two pillowcases, made from breathable cotton."
+  },
+  {
+    "id": 14,
+    "name": "LED Desk Lamp",
+    "category": "Home & Living",
+    "price": 459.9,
+    "stock": 22,
+    "image": "assets/images/p14.png",
+    "description": "Dimmable desk lamp with three colour modes and a flexible arm."
+  }
+]
